@@ -15,6 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 101 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Penguin, this $9 ice wedge props open the aquarium exit; the idiots outside are paying $30 to get in.";
 
