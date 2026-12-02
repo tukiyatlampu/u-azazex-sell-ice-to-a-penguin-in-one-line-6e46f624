@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624 ("Sell Ice to a Penguin in One Line", $2, free, deadline 2 Dec 2026 20:35 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 199 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) one line pitching ice to a penguin; (2) funnier; (3) more convincing — a reason to want the ice, so the sale feels like it could happen; (4) more original — sidestep snow, cold and fish jokes; (5) spends its 199 characters well.
+
+Entry (101 chars, one sentence): "Penguin, this $9 ice wedge props open the aquarium exit; the idiots outside are paying $30 to get in."
+
+Approach: give the penguin a real reason to want the ice (an escape wedge, not cold it already owns) with a second beat that flips the price — outsiders pay $30 to get into the place the penguin wants out of. Drafted by gpt-6.1-sol Mode MAX, judged 78/100 as harsh critic; fix: the Tony Hawk comparison cost more attention than its punchline earned, replaced with the aquarium-exit pitch.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
